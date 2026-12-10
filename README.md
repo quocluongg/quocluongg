@@ -24,23 +24,6 @@
 
 <img src="https://raw.githubusercontent.com/quocluongg/quocluongg/main/assets/spectrum.svg" width="100%" alt="Quang phổ ngôn ngữ lập trình">
 
-### ✦ Dự án chọn lọc
-
-| Dự án | Mô tả | Ngôn ngữ | ★ | Live |
-| :-- | :-- | :-- | :-: | :-- |
-| [nckh-graphrag](https://github.com/quocluongg/nckh-graphrag) | NCKH GraphRAG — re-embed output với BAAI/bge-m3 | Python | 2 | — |
-| [TTTN_D35](https://github.com/quocluongg/TTTN_D35) | Thực tập tốt nghiệp D35 | TypeScript | 2 | — |
-| [telectric-web](https://github.com/quocluongg/telectric-web) | Source code của TElectric VN | TypeScript | — | [telectric.vn](https://telectric.vn) |
-| [rag-qa-evaluation](https://github.com/quocluongg/rag-qa-evaluation) | Đánh giá hiệu quả & độ tin cậy hệ thống RAG hỏi–đáp | Python | — | — |
-| [vietsing-management](https://github.com/quocluongg/vietsing-management) | Viet Sing College MMS — mua sắm, tồn kho, phân phối vật tư | TypeScript | — | — |
-| [d09-eval-colab](https://github.com/quocluongg/d09-eval-colab) | Colab runner so sánh 5 model trích xuất hóa đơn D09 | Python | — | — |
-| [vat-tu-web](https://github.com/quocluongg/vat-tu-web) | Web quản lý vật tư | JavaScript | — | [live](https://vat-tu-web.vercel.app) |
-| [DongHua](https://github.com/quocluongg/DongHua) | Ứng dụng Java — Đông Hoa | Java | 1 | — |
-| [word-highlighter](https://github.com/quocluongg/word-highlighter) | Công cụ highlight từ vựng tiếng Anh | JavaScript | — | — |
-| [loan-factory-clone](https://github.com/quocluongg/loan-factory-clone) | Clone website Loan Factory | HTML | 1 | — |
-
-<sub>→ [xem tất cả 67 repo](https://github.com/quocluongg?tab=repositories)</sub>
-
 ### ✦ Nhịp hoạt động
 
 <div align="center">
