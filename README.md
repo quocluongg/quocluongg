@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/quocluongg/quocluongg/main/assets/banner.svg" width="100%" alt="souta 国梁 — bầu trời cực quang">
-</div>
+</div>   
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=34E39B&center=true&vCenter=true&width=720&height=46&lines=web3+%C2%B7+start-up+%C2%B7+creator;RAG+%C2%B7+GraphRAG+%C2%B7+design-systems;PTIT+%C2%B7+VIQ+Team+%C2%B7+S%C3%A0i+G%C3%B2n" alt="web3 · start-up · creator">
